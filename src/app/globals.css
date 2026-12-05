@@ -65,7 +65,6 @@ figcaption { color: var(--muted); font-size: .82rem; line-height: 1.45; margin-t
 .site-header { position: sticky; top: 0; z-index: 10; background: var(--cream); border-bottom: 1px solid var(--line); }
 .header-row { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 4.7rem; }
 .brand { display: inline-flex; align-items: center; gap: .65rem; line-height: 1; color: var(--deep); flex-shrink: 0; }
-.brand img { border-radius: 50%; background: var(--white); }
 .brand small { display: block; font-size: .64rem; font-weight: 600; letter-spacing: .075em; margin-bottom: .16rem; }
 .brand strong { font: 800 1.7rem/1 var(--heading-font); letter-spacing: -.04em; }
 .desktop-nav, .header-cta { display: none; }
