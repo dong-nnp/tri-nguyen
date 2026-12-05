@@ -22,11 +22,11 @@ npm run build
 npm start
 ```
 
-Đưa mã nguồn và `package-lock.json` lên GitHub, sau đó chọn môi trường hosting hỗ trợ Next.js và dùng lệnh build `npm run build`. Khi có tên miền, đặt `SITE_URL=https://ten-mien-cua-trung-tam` trong môi trường hosting trước khi build để bổ sung canonical, ảnh Open Graph, sitemap và URL tổ chức. `.env.example` có biến mẫu để cấu hình local. `robots.txt` trỏ tới sitemap khi tên miền được cấu hình.
+Website chạy trên Vercel với cấu hình Next.js. Địa chỉ production do Vercel cung cấp được dùng cho canonical, ảnh Open Graph và sitemap. Có thể đặt `SITE_URL` trong cấu hình Vercel để dùng tên miền riêng. `.env.example` chỉ chứa tên biến mẫu.
 
-### GitHub Pages
+### Triển khai lên Vercel
 
-Workflow `.github/workflows/pages.yml` triển khai bản tĩnh trên GitHub Pages khi thay đổi được đẩy lên nhánh `main`. Workflow lấy URL và đường dẫn của site từ cấu hình Pages để tạo liên kết, ảnh, sitemap và metadata đúng địa chỉ.
+Dùng Vercel CLI để triển khai từ bản sao của mã nguồn đã rà soát. Giữ thông tin xác thực, tệp môi trường thật, tệp cấu hình máy cá nhân và lịch sử làm việc trong môi trường local.
 
 ## Công nghệ và cấu trúc
 

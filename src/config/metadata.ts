@@ -1,6 +1,5 @@
 import type { Metadata } from 'next';
 import { site } from './site';
-import { pageUrl, publicUrl } from './paths';
 
 export function pageMetadata({
   title, description, pathname, image, article = false,
@@ -12,7 +11,7 @@ export function pageMetadata({
   article?: boolean;
 }): Metadata {
   const graphTitle = pathname === '/' ? title : `${title} | ${site.name}`;
-  const canonical = site.url ? pageUrl(pathname, site.url) : undefined;
+  const canonical = site.url ? new URL(pathname, site.url).href : undefined;
   return {
     title: pathname === '/' ? { absolute: title } : title,
     description,
@@ -24,7 +23,7 @@ export function pageMetadata({
       title: graphTitle,
       description,
       ...(site.url && { url: canonical, images: [{
-        url: publicUrl(image?.src ?? '/images/hero-doi-ngu.jpg', site.url),
+        url: new URL(image?.src ?? '/images/hero-doi-ngu.jpg', site.url).href,
         alt: image?.alt ?? 'Đội ngũ Trí Nguyên tại buổi họp mặt 20/11',
       }] }),
     },

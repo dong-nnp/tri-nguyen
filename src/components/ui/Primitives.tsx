@@ -1,7 +1,6 @@
 import type { ReactNode } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
-import { assetPath } from '@/config/paths';
 
 export function Container({ children, className = '' }: { children: ReactNode; className?: string }) {
   return <div className={`container ${className}`}>{children}</div>;
@@ -19,7 +18,7 @@ export function Button({ href, children, kind = 'primary' }: { href: string; chi
 }
 
 export function OrganicImage({ src, alt, sizes, priority = false }: { src: string; alt: string; sizes: string; priority?: boolean }) {
-  return <div className="photo"><Image src={assetPath(src)} alt={alt} fill sizes={sizes} preload={priority} /></div>;
+  return <div className="photo"><Image src={src} alt={alt} fill sizes={sizes} preload={priority} /></div>;
 }
 
 export function Branch({ className }: { className: string }) {

@@ -4,7 +4,6 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { ActivityContext } from '@/components/activities/ActivityList';
 import { Container } from '@/components/ui/Primitives';
-import { assetPath } from '@/config/paths';
 import { pageMetadata } from '@/config/metadata';
 import { activities, activityHref } from '@/data/activities';
 
@@ -39,7 +38,7 @@ export default async function ActivityPage({ params }: Props) {
       <h1>{post.title}</h1>
       <p className="activity-lead">{post.summary}</p>
     </header>
-    <Image src={assetPath(post.image.src)} alt={post.image.alt} width={post.image.width} height={post.image.height} sizes="(min-width: 1050px) 960px, 92vw" preload className="activity-article-photo" />
+    <Image src={post.image.src} alt={post.image.alt} width={post.image.width} height={post.image.height} sizes="(min-width: 1050px) 960px, 92vw" preload className="activity-article-photo" />
     <div className="activity-description">
       {post.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
     </div>

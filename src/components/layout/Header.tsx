@@ -1,6 +1,5 @@
 import Image from 'next/image';
 import Link from 'next/link';
-import { assetPath } from '@/config/paths';
 import { site } from '@/config/site';
 import { Button, Container } from '../ui/Primitives';
 import { MobileMenu } from './MobileMenu';
@@ -8,7 +7,7 @@ import { NavLinks } from './NavLinks';
 
 export function Brand() {
   return <Link className="brand" href="/">
-    <Image src={assetPath('/logo/tri-nguyen.png')} width={49} height={49} alt="" unoptimized />
+    <Image src="/logo/tri-nguyen.png" width={49} height={49} alt="" unoptimized />
     <span><small>TRUNG TÂM GIÁO DỤC</small><strong>{site.shortName}</strong></span>
   </Link>;
 }

@@ -5,3 +5,24 @@ next-env.d.ts
 *.tsbuildinfo
 .env*
 !.env.example
+
+# Local tooling, credentials and conversation files
+.vercel/
+.codex/
+.agents/
+AGENTS.md
+.npmrc
+*.pem
+*.key
+*.pfx
+*.p12
+*.log
+auth.json
+credentials.json
+credentials/
+secrets/
+prompts/
+*prompt-history*
+*prompt_history*
+*conversation-history*
+*conversation_history*

@@ -5,7 +5,6 @@ import { HeroSection } from '@/components/sections/HeroSection';
 import { HomeOverviewSection } from '@/components/sections/HomeOverviewSection';
 import { Button, Container } from '@/components/ui/Primitives';
 import { pageMetadata } from '@/config/metadata';
-import { pageUrl, publicUrl } from '@/config/paths';
 import { site } from '@/config/site';
 import { activities } from '@/data/activities';
 
@@ -24,7 +23,7 @@ export default function Home() {
     telephone: site.phoneHref.slice(4),
     email: site.email,
     address: { '@type': 'PostalAddress', addressLocality: site.addressLocality, addressRegion: site.addressRegion, addressCountry: 'VN' },
-    ...(site.url && { url: pageUrl('/', site.url), logo: publicUrl('/logo/tri-nguyen.png', site.url) }),
+    ...(site.url && { url: site.url, logo: new URL('/logo/tri-nguyen.png', site.url).href }),
   };
 
   return <>

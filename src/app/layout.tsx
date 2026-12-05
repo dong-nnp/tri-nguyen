@@ -6,7 +6,6 @@ import '@fontsource/be-vietnam-pro/500.css';
 import '@fontsource/be-vietnam-pro/600.css';
 import { Footer } from '@/components/layout/Footer';
 import { Header } from '@/components/layout/Header';
-import { assetPath } from '@/config/paths';
 import { site } from '@/config/site';
 import './globals.css';
 
@@ -14,7 +13,7 @@ export const metadata: Metadata = {
   title: { default: site.name, template: `%s | ${site.name}` },
   description: site.description,
   metadataBase: site.url ? new URL(site.url) : undefined,
-  icons: { icon: assetPath('/logo/favicon.png') },
+  icons: { icon: '/logo/favicon.png' },
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {

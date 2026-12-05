@@ -1,3 +1,5 @@
+const vercelHost = process.env.VERCEL_PROJECT_PRODUCTION_URL;
+
 export const site = {
   name: 'Trung tâm Giáo dục Trí Nguyên',
   shortName: 'Trí Nguyên',
@@ -12,7 +14,7 @@ export const site = {
   facebookUrl: 'https://www.facebook.com/profile.php?id=100032295382081',
   zaloUrl: '',
   hours: '',
-  url: process.env.SITE_URL,
+  url: process.env.SITE_URL || (vercelHost ? `https://${vercelHost}` : undefined),
   description: 'Trí Nguyên đồng hành cùng trẻ và gia đình qua các chương trình can thiệp sớm, giáo dục đặc biệt và phát triển kỹ năng tại Đồng Nai.',
 };
 
